@@ -5,13 +5,13 @@ An Android app for managing welfare and care requests, built with **Kotlin** and
 ## Features
 
 - **Role-based access** – separate home screens and navigation for each role:
-  - **Resident** – create new requests and track their progress
-  - **Coordinator** – view residents and assign requests to support workers
-  - **Support worker** – see assigned visits, run a visit timer, complete visits and view visit history
-  - **Reviewer** – review completed work and record decisions
-  - **Admin** – dashboard stats, manage users and categories, and view the audit log
+  - **Resident / carer** – register, create new requests and track their progress
+  - **Coordinator** – request dashboard with status filters, a residents list, and **bulk assignment** of several requests to a support worker with a priority, deadline template and checklist
+  - **Support worker** – today's visits, a **visit timer**, required outcome notes and visit history per resident
+  - **Reviewer** – a review queue based on a **sampling policy** (e.g. 20% of completed visits), verify or **escalate** with a reason and priority override, and a notes history / visit timeline
+  - **Admin** – dashboard stats, add staff, manage concern categories (default deadlines and priorities), and view the audit log
+- **Audit trail with CSV export** – key actions are logged and can be filtered and exported
 - **Offline storage** – all data is stored locally in an SQLite database (users, categories, requests, assignments, visit records, reviewer decisions, audit logs and sessions)
-- **Audit trail** – key actions are logged for admins to review
 - **Light and dark themes**, plus a **Tamil translation** (`values-ta`)
 - **Mini games** – a small Games section (Guess the Number and a Dice game)
 
@@ -62,4 +62,30 @@ The app adds sample users the first time it runs. These are **fake test accounts
 
 ## Screenshots
 
-_Add screenshots here – e.g. login, resident home, worker visits and admin dashboard._
+### Sign up and settings
+<table>
+<tr><td align="center"><img src="docs/screenshots/create-account.png" width="220"><br><sub>Create account</sub></td><td align="center"><img src="docs/screenshots/settings.png" width="220"><br><sub>Settings</sub></td><td align="center"><img src="docs/screenshots/coordinator-dashboard-dark.png" width="220"><br><sub>Dark theme</sub></td></tr>
+</table>
+
+### Admin
+<table>
+<tr><td align="center"><img src="docs/screenshots/admin-categories.png" width="220"><br><sub>Category management</sub></td><td align="center"><img src="docs/screenshots/admin-new-category.png" width="220"><br><sub>New category</sub></td><td align="center"><img src="docs/screenshots/admin-add-staff.png" width="220"><br><sub>Add staff member</sub></td></tr>
+<tr><td align="center"><img src="docs/screenshots/admin-audit.png" width="220"><br><sub>Audit review</sub></td><td align="center"><img src="docs/screenshots/admin-audit-export.png" width="220"><br><sub>Audit CSV export</sub></td><td align="center"><img src="docs/screenshots/admin-dashboard-tamil.png" width="220"><br><sub>Dashboard in Tamil</sub></td></tr>
+</table>
+
+### Coordinator
+<table>
+<tr><td align="center"><img src="docs/screenshots/coordinator-dashboard.png" width="220"><br><sub>Request dashboard</sub></td><td align="center"><img src="docs/screenshots/coordinator-assign.png" width="220"><br><sub>Bulk assignment</sub></td><td align="center"><img src="docs/screenshots/coordinator-assign-checklist.png" width="220"><br><sub>Deadline and checklist</sub></td></tr>
+<tr><td align="center"><img src="docs/screenshots/coordinator-residents.png" width="220"><br><sub>Residents</sub></td></tr>
+</table>
+
+### Reviewer
+<table>
+<tr><td align="center"><img src="docs/screenshots/reviewer-queue.png" width="220"><br><sub>Review queue</sub></td><td align="center"><img src="docs/screenshots/reviewer-decision.png" width="220"><br><sub>Review decision</sub></td></tr>
+<tr><td align="center"><img src="docs/screenshots/reviewer-escalate.png" width="220"><br><sub>Escalation reasons</sub></td><td align="center"><img src="docs/screenshots/reviewer-history.png" width="220"><br><sub>Notes history</sub></td></tr>
+</table>
+
+### Support worker
+<table>
+<tr><td align="center"><img src="docs/screenshots/worker-visits.png" width="220"><br><sub>My visits</sub></td><td align="center"><img src="docs/screenshots/worker-visit-in-progress.png" width="220"><br><sub>Visit in progress</sub></td><td align="center"><img src="docs/screenshots/worker-visit-history.png" width="220"><br><sub>Visit history</sub></td></tr>
+</table>
