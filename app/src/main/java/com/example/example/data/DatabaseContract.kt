@@ -1,0 +1,207 @@
+package com.example.example.data
+
+import android.database.sqlite.SQLiteDatabase
+
+const val DATABASE_NAME = "welfare.db"
+const val DATABASE_VERSION = 10
+
+const val ROLE_ADMIN = "ADMIN"
+const val ROLE_COORDINATOR = "COORDINATOR"
+const val ROLE_REVIEWER = "REVIEWER"
+const val ROLE_WORKER = "WORKER"
+const val ROLE_RESIDENT = "RESIDENT"
+const val ROLE_CARER = "CARER"
+
+const val STATUS_DRAFT = "DRAFT"
+const val STATUS_SUBMITTED = "SUBMITTED"
+const val STATUS_UNDER_REVIEW = "UNDER_REVIEW"
+const val STATUS_ASSIGNED = "ASSIGNED"
+const val STATUS_IN_PROGRESS = "IN_PROGRESS"
+const val STATUS_VISIT_COMPLETED = "VISIT_COMPLETED"
+const val STATUS_VERIFIED = "VERIFIED"
+const val STATUS_ESCALATED = "ESCALATED"
+
+const val TABLE_USERS = "users"
+const val TABLE_CATEGORIES = "categories"
+const val TABLE_REQUESTS = "requests"
+const val TABLE_ASSIGNMENTS = "assignments"
+const val TABLE_VISIT_RECORDS = "visit_records"
+const val TABLE_AUDIT_LOGS = "audit_logs"
+const val TABLE_REVIEWER_DECISIONS = "reviewer_decisions"
+const val TABLE_SESSIONS = "sessions"
+
+const val COL_ID = "id"
+
+const val COL_USER_FULL_NAME = "full_name"
+const val COL_USER_EMAIL = "email"
+const val COL_USER_PASSWORD = "password"
+const val COL_USER_ROLE = "role"
+const val COL_USER_ACTIVE = "active"
+
+const val COL_CATEGORY_NAME = "name"
+const val COL_CATEGORY_DESCRIPTION = "description"
+const val COL_CATEGORY_DEADLINE_HOURS = "deadline_hours"
+const val COL_CATEGORY_PRIORITY = "priority"
+const val COL_CATEGORY_ACTIVE = "active"
+
+const val COL_REQUEST_TITLE = "title"
+const val COL_REQUEST_REQUESTER_USER_ID = "requester_user_id"
+const val COL_REQUEST_DESCRIPTION = "description"
+const val COL_REQUEST_ADDRESS = "address"
+const val COL_REQUEST_RESIDENT_NAME = "resident_name"
+const val COL_REQUEST_CATEGORY = "category"
+const val COL_REQUEST_CONTACT = "preferred_contact"
+const val COL_REQUEST_NOTES = "notes"
+const val COL_REQUEST_STATUS = "status"
+const val COL_REQUEST_PRIORITY = "priority"
+const val COL_REQUEST_SUBMITTED_DATE = "submitted_date"
+const val COL_REQUEST_TIMER_STARTED_AT = "timer_started_at_millis"
+const val COL_REQUEST_TIMER_ACCUMULATED_SECONDS = "timer_accumulated_seconds"
+const val COL_REQUEST_TIMER_RUNNING = "timer_running"
+const val COL_REQUEST_VISIT_COMPLETED_AT_MILLIS = "visit_completed_at_millis"
+
+const val COL_ASSIGNMENT_REQUEST_ID = "request_id"
+const val COL_ASSIGNMENT_WORKER_ID = "worker_id"
+const val COL_ASSIGNMENT_COORDINATOR_ID = "coordinator_id"
+const val COL_ASSIGNMENT_PRIORITY = "priority"
+const val COL_ASSIGNMENT_DEADLINE = "deadline"
+
+const val COL_VISIT_WORKER_ID = "worker_id"
+const val COL_VISIT_REQUEST_ID = "request_id"
+const val COL_VISIT_STATUS = "status"
+const val COL_VISIT_DURATION_SECONDS = "duration_seconds"
+const val COL_VISIT_NOTES = "notes"
+const val COL_VISIT_COMPLETED_AT_MILLIS = "completed_at_millis"
+
+const val COL_AUDIT_ACTOR = "actor"
+const val COL_AUDIT_ACTION = "action_text"
+
+const val COL_DECISION_REQUEST_ID = "request_id"
+const val COL_DECISION_REVIEWER_ID = "reviewer_id"
+const val COL_DECISION_DECISION = "decision"
+const val COL_DECISION_NOTES = "notes"
+const val COL_DECISION_REVIEWED_AT_MILLIS = "reviewed_at_millis"
+
+const val COL_SESSION_EMAIL = "email"
+const val COL_SESSION_USER_ID = "user_id"
+const val COL_SESSION_FULL_NAME = "full_name"
+const val COL_SESSION_ROLE = "role"
+const val COL_SESSION_IS_LOGGED_IN = "is_logged_in"
+
+const val CREATE_USERS_TABLE = """
+    CREATE TABLE $TABLE_USERS (
+        $COL_ID INTEGER PRIMARY KEY AUTOINCREMENT,
+        $COL_USER_FULL_NAME TEXT,
+        $COL_USER_EMAIL TEXT UNIQUE,
+        $COL_USER_PASSWORD TEXT,
+        $COL_USER_ROLE TEXT,
+        $COL_USER_ACTIVE INTEGER DEFAULT 1
+    )
+"""
+
+const val CREATE_CATEGORIES_TABLE = """
+    CREATE TABLE $TABLE_CATEGORIES (
+        $COL_ID INTEGER PRIMARY KEY AUTOINCREMENT,
+        $COL_CATEGORY_NAME TEXT,
+        $COL_CATEGORY_DESCRIPTION TEXT,
+        $COL_CATEGORY_DEADLINE_HOURS INTEGER,
+        $COL_CATEGORY_PRIORITY TEXT,
+        $COL_CATEGORY_ACTIVE INTEGER
+    )
+"""
+
+const val CREATE_REQUESTS_TABLE = """
+    CREATE TABLE $TABLE_REQUESTS (
+        $COL_ID INTEGER PRIMARY KEY AUTOINCREMENT,
+        $COL_REQUEST_TITLE TEXT,
+        $COL_REQUEST_REQUESTER_USER_ID INTEGER DEFAULT 0,
+        $COL_REQUEST_DESCRIPTION TEXT,
+        $COL_REQUEST_ADDRESS TEXT,
+        $COL_REQUEST_RESIDENT_NAME TEXT,
+        $COL_REQUEST_CATEGORY TEXT,
+        $COL_REQUEST_CONTACT TEXT,
+        $COL_REQUEST_NOTES TEXT,
+        $COL_REQUEST_STATUS TEXT,
+        $COL_REQUEST_PRIORITY TEXT,
+        $COL_REQUEST_SUBMITTED_DATE TEXT,
+        $COL_REQUEST_TIMER_STARTED_AT INTEGER,
+        $COL_REQUEST_TIMER_ACCUMULATED_SECONDS INTEGER DEFAULT 0,
+        $COL_REQUEST_TIMER_RUNNING INTEGER DEFAULT 0,
+        $COL_REQUEST_VISIT_COMPLETED_AT_MILLIS INTEGER
+    )
+"""
+
+const val CREATE_ASSIGNMENTS_TABLE = """
+    CREATE TABLE $TABLE_ASSIGNMENTS (
+        $COL_ID INTEGER PRIMARY KEY AUTOINCREMENT,
+        $COL_ASSIGNMENT_REQUEST_ID INTEGER,
+        $COL_ASSIGNMENT_WORKER_ID INTEGER,
+        $COL_ASSIGNMENT_COORDINATOR_ID INTEGER,
+        $COL_ASSIGNMENT_PRIORITY TEXT,
+        $COL_ASSIGNMENT_DEADLINE TEXT
+    )
+"""
+
+const val CREATE_VISIT_RECORDS_TABLE = """
+    CREATE TABLE $TABLE_VISIT_RECORDS (
+        $COL_ID INTEGER PRIMARY KEY AUTOINCREMENT,
+        $COL_VISIT_WORKER_ID INTEGER,
+        $COL_VISIT_REQUEST_ID INTEGER,
+        $COL_VISIT_STATUS TEXT,
+        $COL_VISIT_DURATION_SECONDS INTEGER,
+        $COL_VISIT_NOTES TEXT,
+        $COL_VISIT_COMPLETED_AT_MILLIS INTEGER
+    )
+"""
+
+const val CREATE_AUDIT_LOGS_TABLE = """
+    CREATE TABLE $TABLE_AUDIT_LOGS (
+        $COL_ID INTEGER PRIMARY KEY AUTOINCREMENT,
+        $COL_AUDIT_ACTOR TEXT,
+        $COL_AUDIT_ACTION TEXT
+    )
+"""
+
+const val CREATE_REVIEWER_DECISIONS_TABLE = """
+    CREATE TABLE $TABLE_REVIEWER_DECISIONS (
+        $COL_ID INTEGER PRIMARY KEY AUTOINCREMENT,
+        $COL_DECISION_REQUEST_ID INTEGER,
+        $COL_DECISION_REVIEWER_ID INTEGER,
+        $COL_DECISION_DECISION TEXT,
+        $COL_DECISION_NOTES TEXT,
+        $COL_DECISION_REVIEWED_AT_MILLIS INTEGER
+    )
+"""
+
+const val CREATE_SESSIONS_TABLE = """
+    CREATE TABLE $TABLE_SESSIONS (
+        $COL_ID INTEGER PRIMARY KEY AUTOINCREMENT,
+        $COL_SESSION_USER_ID INTEGER,
+        $COL_SESSION_FULL_NAME TEXT,
+        $COL_SESSION_EMAIL TEXT,
+        $COL_SESSION_ROLE TEXT,
+        $COL_SESSION_IS_LOGGED_IN INTEGER
+    )
+"""
+
+fun createAllTables(db: SQLiteDatabase) {
+    db.execSQL(CREATE_USERS_TABLE)
+    db.execSQL(CREATE_CATEGORIES_TABLE)
+    db.execSQL(CREATE_REQUESTS_TABLE)
+    db.execSQL(CREATE_ASSIGNMENTS_TABLE)
+    db.execSQL(CREATE_VISIT_RECORDS_TABLE)
+    db.execSQL(CREATE_AUDIT_LOGS_TABLE)
+    db.execSQL(CREATE_REVIEWER_DECISIONS_TABLE)
+    db.execSQL(CREATE_SESSIONS_TABLE)
+}
+
+fun dropAllTables(db: SQLiteDatabase) {
+    db.execSQL("DROP TABLE IF EXISTS $TABLE_SESSIONS")
+    db.execSQL("DROP TABLE IF EXISTS $TABLE_REVIEWER_DECISIONS")
+    db.execSQL("DROP TABLE IF EXISTS $TABLE_AUDIT_LOGS")
+    db.execSQL("DROP TABLE IF EXISTS $TABLE_VISIT_RECORDS")
+    db.execSQL("DROP TABLE IF EXISTS $TABLE_ASSIGNMENTS")
+    db.execSQL("DROP TABLE IF EXISTS $TABLE_REQUESTS")
+    db.execSQL("DROP TABLE IF EXISTS $TABLE_CATEGORIES")
+    db.execSQL("DROP TABLE IF EXISTS $TABLE_USERS")
+}

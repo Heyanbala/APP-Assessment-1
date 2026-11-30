@@ -1,0 +1,211 @@
+<resources>
+    <string name="app_name">CareLink</string>
+
+    <!-- Auth -->
+    <string name="new_account">புதிய கணக்கு</string>
+    <string name="create_your_account">தொடர உங்கள் கணக்கை உருவாக்கவும்</string>
+    <string name="register">பதிவு செய்</string>
+    <string name="create_account">கணக்கு உருவாக்கு</string>
+    <string name="sign_in">உள்நுழை</string>
+    <string name="log_in">உள்நுழை</string>
+    <string name="email">மின்னஞ்சல்</string>
+    <string name="password">கடவுச்சொல்</string>
+    <string name="masked_password">********</string>
+    <string name="full_name">முழு பெயர்</string>
+    <string name="i_am_a">நான்:</string>
+    <string name="resident">வசிப்பாளர்</string>
+    <string name="carer">பராமரிப்பாளர்</string>
+    <string name="already_have_account">ஏற்கனவே கணக்கு உள்ளதா?</string>
+    <string name="go_back_to_sign_in">உள்நுழைவு பக்கத்திற்குச் செல்லவும்</string>
+    <string name="account_disabled_title">கணக்கு முடக்கப்பட்டது</string>
+    <string name="account_disabled">உங்கள் கணக்கு முடக்கப்பட்டுள்ளது. நிர்வாகியை தொடர்பு கொள்ளவும்.</string>
+    <string name="invalid_login">மின்னஞ்சல் அல்லது கடவுச்சொல் தவறானது</string>
+    <string name="please_enter_email_password">மின்னஞ்சல் மற்றும் கடவுச்சொல்லை உள்ளிடவும்</string>
+    <string name="please_fill_all_fields">அனைத்து புலங்களையும் நிரப்பவும்</string>
+    <string name="login_successful">உள்நுழைவு வெற்றிகரமாக முடிந்தது</string>
+    <string name="account_created">கணக்கு உருவாக்கப்பட்டது</string>
+    <string name="public_registration_roles_error">வசிப்பாளர் அல்லது பராமரிப்பாளர் மட்டும் சுயமாக பதிவு செய்யலாம்</string>
+    <string name="ok">சரி</string>
+    <string name="light">ஒளி</string>
+    <string name="dark">இருள்</string>
+
+    <!-- Common -->
+    <string name="dashboard">டாஷ்போர்டு</string>
+    <string name="settings">அமைப்புகள்</string>
+    <string name="profile">சுயவிவரம்</string>
+    <string name="sign_out">வெளியேறு</string>
+    <string name="back">பின் செல்ல</string>
+    <string name="save">சேமி</string>
+    <string name="cancel">ரத்து செய்</string>
+    <string name="edit">திருத்து</string>
+    <string name="delete">நீக்கு</string>
+    <string name="enable">இயக்கு</string>
+    <string name="disable">முடக்கு</string>
+    <string name="active">செயலில் உள்ளது</string>
+    <string name="disabled">முடக்கப்பட்டது</string>
+    <string name="new_label">புதியது</string>
+    <string name="close">மூடு</string>
+    <string name="home">முகப்பு</string>
+    <string name="games">விளையாட்டுகள்</string>
+    <string name="request">கோரிக்கை</string>
+    <string name="history">வரலாறு</string>
+    <string name="clear">அழி</string>
+    <string name="menu">மெனு</string>
+
+    <!-- Settings -->
+    <string name="dark_theme">இருண்ட தீம்</string>
+    <string name="switch_light_dark">ஒளி மற்றும் இருண்ட தோற்றத்தை மாற்றவும்</string>
+    <string name="language">மொழி</string>
+    <string name="choose_language">உங்களுக்கு விருப்பமான பயன்பாட்டு மொழியைத் தேர்வு செய்யவும்</string>
+    <string name="open_language_settings">மொழி அமைப்புகளைத் திற</string>
+    <string name="on">ஆன்</string>
+    <string name="off">ஆஃப்</string>
+
+    <!-- Resident / Carer -->
+    <string name="my_requests">என் கோரிக்கைகள்</string>
+    <string name="new_request">புதிய கோரிக்கை</string>
+    <string name="need_help_title">உதவி தேவைதா அல்லது கவலை தெரிவிக்க வேண்டுமா?</string>
+    <string name="need_help_body">ஒரு நலன் கோரிக்கையை உருவாக்குங்கள். எங்கள் குழு சரியான நடவடிக்கை எடுக்கும்.</string>
+    <string name="no_requests_yet">இன்னும் நலன் கோரிக்கைகள் இல்லை.</string>
+    <string name="tap_new_request">கவலை தெரிவிக்க புதிய கோரிக்கையைத் தட்டவும்.</string>
+    <string name="need_urgent_help">அவசர உதவி தேவையா?</string>
+    <string name="emergency_help_body">இது அவசர நிலை என்றால், அவசர சேவைகள் அல்லது உங்கள் ஆதரவு வரியை தொடர்பு கொள்ளவும்.</string>
+    <string name="view_help">உதவியைப் பார்</string>
+
+    <!-- New Request -->
+    <string name="title_required_label">தலைப்பு *</string>
+    <string name="enter_short_title">சிறிய தலைப்பை உள்ளிடவும்</string>
+    <string name="describe_concern_required">கவலையை விவரிக்கவும் *</string>
+    <string name="describe_concern_placeholder">சிக்கல் பற்றிய விவரங்களை வழங்கவும்</string>
+    <string name="address_required">முகவரி *</string>
+    <string name="address">முகவரி</string>
+    <string name="enter_full_address">உங்கள் முழு முகவரியை உள்ளிடவும்</string>
+    <string name="concern_category_required">கவலை வகை *</string>
+    <string name="preferred_contact_method">விருப்பமான தொடர்பு முறை</string>
+    <string name="optional_notes">விருப்ப குறிப்புகள்</string>
+    <string name="optional_notes_placeholder">தேவைப்பட்டால் கூடுதல் தகவல்</string>
+    <string name="submit_request">கோரிக்கையை சமர்ப்பி</string>
+    <string name="submit">சமர்ப்பி</string>
+    <string name="save_draft">வரைவாக சேமி</string>
+    <string name="title_required_error">தலைப்பு தேவை</string>
+    <string name="description_required_error">விளக்கம் தேவை</string>
+    <string name="address_required_error">முகவரி தேவை</string>
+    <string name="request_save_error">கோரிக்கையை சேமிக்க முடியவில்லை</string>
+
+    <!-- Categories -->
+    <string name="routine_check">வழக்கமான சோதனை</string>
+    <string name="missed_contact">தொடர்பு தவறியது</string>
+    <string name="wellbeing_concern">நலன் கவலை</string>
+
+    <!-- Coordinator -->
+    <string name="care_coordinator">பராமரிப்பு ஒருங்கிணைப்பாளர்</string>
+    <string name="request_dashboard">கோரிக்கை டாஷ்போர்டு</string>
+    <string name="coordinator_dashboard_subtitle">கோரிக்கைகளை மதிப்பாய்வு செய்து, பல வழக்குகளைத் தேர்ந்தெடுத்து, ஆதரவு பணியாளர்களுக்கு ஒதுக்கவும்.</string>
+    <string name="all_requests">அனைத்து கோரிக்கைகள்</string>
+    <string name="residents">வசிப்பாளர்கள்</string>
+    <string name="residents_subtitle">நலன் கோரிக்கைகளுடன் இணைக்கப்பட்ட வசிப்பாளர்கள் மற்றும் பராமரிப்பாளர்களைப் பார்க்கவும்.</string>
+    <string name="resident_summary">வசிப்பாளர் சுருக்கம்</string>
+    <string name="open_requests_count">திறந்த கோரிக்கைகள்: %1$d</string>
+    <string name="completed_requests_count">முடிந்த கோரிக்கைகள்: %1$d</string>
+    <string name="submitted">சமர்ப்பிக்கப்பட்டது</string>
+    <string name="assigned">ஒதுக்கப்பட்டது</string>
+    <string name="in_progress">செயலில் உள்ளது</string>
+    <string name="pending_assignment">ஒதுக்கீடு நிலுவையில் உள்ளது</string>
+    <string name="under_review">மதிப்பாய்வில் உள்ளது</string>
+    <string name="visit_completed">பார்வை முடிந்தது</string>
+    <string name="overdue">காலம் கடந்தது</string>
+    <string name="selected_count">%1$d தேர்ந்தெடுக்கப்பட்டது</string>
+    <string name="assign">ஒதுக்கு</string>
+
+    <!-- Worker -->
+    <string name="my_visits">என் பார்வைகள்</string>
+    <string name="assigned_visits_tasks">உங்களுக்கு ஒதுக்கப்பட்ட பார்வைகள் மற்றும் பணிகள்</string>
+    <string name="today_visits">இன்றைய பார்வைகள்</string>
+    <string name="upcoming">வரவுள்ளது</string>
+    <string name="completed">முடிந்தது</string>
+    <string name="start_timer">டைமரை தொடங்கு</string>
+    <string name="timer_running">டைமர் இயங்குகிறது</string>
+    <string name="timer_stopped">டைமர் நிறுத்தப்பட்டது</string>
+    <string name="pause">இடைநிறுத்து</string>
+    <string name="resume">தொடரு</string>
+    <string name="stop">நிறுத்து</string>
+    <string name="complete_visit">பார்வையை முடிந்ததாக குறி</string>
+    <string name="no_visits_assigned">இன்னும் பார்வைகள் ஒதுக்கப்படவில்லை.</string>
+    <string name="assigned_visits_empty_body">ஒருங்கிணைப்பாளர் உங்களுக்கு பணி அனுப்பும்போது ஒதுக்கப்பட்ட பார்வைகள் இங்கே தோன்றும்.</string>
+    <string name="visit_history">பார்வை வரலாறு</string>
+    <string name="visit_in_progress">பார்வை நடைபெறுகிறது</string>
+    <string name="outcome_notes_required">முடிவு குறிப்புகள் *</string>
+    <string name="notes_required_to_complete">இந்த பார்வையை முடிக்க குறிப்புகள் தேவை.</string>
+    <string name="enter_outcome_notes">முடிவு குறிப்புகளை உள்ளிடவும்</string>
+    <string name="note_required">குறிப்பு தேவை</string>
+    <string name="note_required_body">இந்த பார்வையை முடிந்ததாக குறிக்க முன் முடிவு குறிப்புகளை உள்ளிட வேண்டும்.</string>
+
+    <!-- Reviewer -->
+    <string name="review_queue">மதிப்பாய்வு வரிசை</string>
+    <string name="to_review">மதிப்பாய்வு செய்ய</string>
+    <string name="verified">சரிபார்க்கப்பட்டது</string>
+    <string name="escalated">மேல்மட்டத்திற்கு அனுப்பப்பட்டது</string>
+    <string name="verify">சரிபார்</string>
+    <string name="escalate">மேல்மட்டத்திற்கு அனுப்பு</string>
+    <string name="review_decision">மதிப்பாய்வு முடிவு</string>
+    <string name="safeguarding_reviewer">பாதுகாப்பு மதிப்பாய்வாளர்</string>
+    <string name="completed_visits_review">மதிப்பாய்வுக்குத் தேர்ந்தெடுக்கப்பட்ட முடிந்த பார்வைகள்</string>
+    <string name="visits_awaiting_review">மதிப்பாய்வுக்காக காத்திருக்கும் பார்வைகள்</string>
+
+    <!-- Admin -->
+    <string name="admin">நிர்வாகி</string>
+    <string name="admin_dashboard">நிர்வாகி டாஷ்போர்டு</string>
+    <string name="basic_analytics">அடிப்படை பகுப்பாய்வு</string>
+    <string name="analytics_subtitle">நலன் கோரிக்கை செயல்திறன் பற்றிய விரைவு சுருக்கம்.</string>
+    <string name="users">பயனர்கள்</string>
+    <string name="categories">வகைகள்</string>
+    <string name="category">வகை</string>
+    <string name="category_management">வகை மேலாண்மை</string>
+    <string name="category_management_subtitle">கவலை வகைகள், இயல்புநிலை காலக்கெடுகள் மற்றும் முன்னுரிமை நிலைகளை நிர்வகிக்கவும்.</string>
+    <string name="new_category">புதிய வகை</string>
+    <string name="edit_category">வகையைத் திருத்து</string>
+    <string name="category_name">வகை பெயர்</string>
+    <string name="default_deadline">இயல்புநிலை காலக்கெடு: %1$d மணி</string>
+    <string name="default_deadline_hours">இயல்புநிலை காலக்கெடு மணி</string>
+    <string name="default_priority">இயல்புநிலை முன்னுரிமை</string>
+    <string name="priority_value">முன்னுரிமை: %1$s</string>
+    <string name="category_name_required">வகை பெயர் தேவை</string>
+    <string name="deadline_number_required">காலக்கெடு எண்ணாக இருக்க வேண்டும்</string>
+    <string name="audit">தணிக்கை</string>
+    <string name="audit_review">தணிக்கை மதிப்பாய்வு</string>
+    <string name="audit_review_subtitle">பயனர், தேதி அல்லது செயல் அடிப்படையில் தணிக்கை பதிவுகளைப் பார்க்கவும்.</string>
+    <string name="export_csv">CSV ஏற்றுமதி</string>
+    <string name="audit_csv_saved">தணிக்கை CSV சேமிக்கப்பட்டது: %1$s</string>
+    <string name="filter_by_action">செயல் மூலம் வடிகட்டு</string>
+    <string name="audit_logs_count">தணிக்கை பதிவுகள் (%1$d)</string>
+    <string name="new_staff">புதிய பணியாளர்</string>
+    <string name="active_users">செயலில் உள்ள பயனர்கள்</string>
+    <string name="total_requests">மொத்த கோரிக்கைகள்</string>
+    <string name="escalations">மேல்மட்ட வழக்குகள்</string>
+    <string name="enabled_accounts">இயக்கப்பட்ட கணக்குகள்</string>
+    <string name="total_cases">மொத்த வழக்குகள்</string>
+    <string name="active_categories">செயலில் உள்ள வகைகள்</string>
+    <string name="active_categories_count">%1$d செயலில் உள்ள வகைகள்</string>
+    <string name="user_management">பயனர் மேலாண்மை</string>
+    <string name="user_management_subtitle">பணியாளர் கணக்குகளை உள்ளூரில் உருவாக்க, திருத்த அல்லது முடக்கவும்.</string>
+    <string name="disable_account_title">இந்த கணக்கை முடக்கவா?</string>
+    <string name="disable_account_body">இந்த கணக்கை முடக்கவா? இந்த பயனர் இனி உள்நுழைய முடியாது.</string>
+
+    <!-- Profile -->
+    <string name="my_profile">என் சுயவிவரம்</string>
+    <string name="profile_icon">சுயவிவர ஐகான்</string>
+    <string name="account_details">கணக்கு விவரங்கள்</string>
+    <string name="profile_updated">சுயவிவரம் புதுப்பிக்கப்பட்டது</string>
+    <string name="save_changes">மாற்றங்களை சேமி</string>
+    <string name="edit_profile">சுயவிவரத்தைத் திருத்து</string>
+    <string name="change_password">கடவுச்சொல்லை மாற்று</string>
+    <string name="change">மாற்று</string>
+    <string name="update_account_password">உங்கள் கணக்கு கடவுச்சொல்லைப் புதுப்பிக்கவும்</string>
+    <string name="current_password">தற்போதைய கடவுச்சொல்</string>
+    <string name="new_password">புதிய கடவுச்சொல்</string>
+    <string name="confirm_new_password">புதிய கடவுச்சொல்லை உறுதிப்படுத்து</string>
+    <string name="please_fill_password_fields">அனைத்து கடவுச்சொல் புலங்களையும் நிரப்பவும்</string>
+    <string name="new_passwords_no_match">புதிய கடவுச்சொற்கள் பொருந்தவில்லை</string>
+    <string name="password_changed">கடவுச்சொல் மாற்றப்பட்டது</string>
+    <string name="update_password">கடவுச்சொல்லைப் புதுப்பி</string>
+</resources>
