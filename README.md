@@ -5,11 +5,11 @@ An Android app for managing welfare and care requests, built with **Kotlin** and
 ## Features
 
 - **Role-based access** – separate home screens and navigation for each role:
-  - **Resident / carer** – register, create new requests and track their progress
+  - **Resident / carer** – register, create requests (or save drafts) with a category and preferred contact method, track their progress, and edit their profile
   - **Coordinator** – request dashboard with status filters, a residents list, and **bulk assignment** of several requests to a support worker with a priority, deadline template and checklist
   - **Support worker** – today's visits, a **visit timer**, required outcome notes and visit history per resident
   - **Reviewer** – a review queue based on a **sampling policy** (e.g. 20% of completed visits), verify or **escalate** with a reason and priority override, and a notes history / visit timeline
-  - **Admin** – dashboard stats, add staff, manage concern categories (default deadlines and priorities), and view the audit log
+  - **Admin** – dashboard stats, add, edit and disable staff accounts, manage concern categories (default deadlines and priorities), and view the audit log
 - **Audit trail with CSV export** – key actions are logged and can be filtered and exported
 - **Offline storage** – all data is stored locally in an SQLite database (users, categories, requests, assignments, visit records, reviewer decisions, audit logs and sessions)
 - **Light and dark themes**, plus a **Tamil translation** (`values-ta`)
@@ -62,15 +62,23 @@ The app adds sample users the first time it runs. These are **fake test accounts
 
 ## Screenshots
 
-### Sign up and settings
+### Sign in and sign up
 <table>
-<tr><td align="center"><img src="docs/screenshots/create-account.png" width="220"><br><sub>Create account</sub></td><td align="center"><img src="docs/screenshots/settings.png" width="220"><br><sub>Settings</sub></td><td align="center"><img src="docs/screenshots/coordinator-dashboard-dark.png" width="220"><br><sub>Dark theme</sub></td></tr>
+<tr><td align="center"><img src="docs/screenshots/sign-in.png" width="220"><br><sub>Sign in</sub></td><td align="center"><img src="docs/screenshots/create-account.png" width="220"><br><sub>Create account</sub></td><td align="center"><img src="docs/screenshots/settings.png" width="220"><br><sub>Settings</sub></td></tr>
+</table>
+
+### Resident / carer
+<table>
+<tr><td align="center"><img src="docs/screenshots/resident-home.png" width="220"><br><sub>Resident home</sub></td><td align="center"><img src="docs/screenshots/resident-new-request.png" width="220"><br><sub>New request</sub></td><td align="center"><img src="docs/screenshots/resident-profile.png" width="220"><br><sub>Profile</sub></td></tr>
+<tr><td align="center"><img src="docs/screenshots/carer-home-dark.png" width="220"><br><sub>Carer home (dark theme)</sub></td><td align="center"><img src="docs/screenshots/games.png" width="220"><br><sub>Games</sub></td><td align="center"><img src="docs/screenshots/coordinator-dashboard-dark.png" width="220"><br><sub>Coordinator (dark theme)</sub></td></tr>
 </table>
 
 ### Admin
 <table>
+<tr><td align="center"><img src="docs/screenshots/admin-dashboard.png" width="220"><br><sub>Dashboard</sub></td><td align="center"><img src="docs/screenshots/admin-users.png" width="220"><br><sub>Manage users</sub></td><td align="center"><img src="docs/screenshots/admin-disable-user.png" width="220"><br><sub>Disable account</sub></td></tr>
 <tr><td align="center"><img src="docs/screenshots/admin-categories.png" width="220"><br><sub>Category management</sub></td><td align="center"><img src="docs/screenshots/admin-new-category.png" width="220"><br><sub>New category</sub></td><td align="center"><img src="docs/screenshots/admin-add-staff.png" width="220"><br><sub>Add staff member</sub></td></tr>
 <tr><td align="center"><img src="docs/screenshots/admin-audit.png" width="220"><br><sub>Audit review</sub></td><td align="center"><img src="docs/screenshots/admin-audit-export.png" width="220"><br><sub>Audit CSV export</sub></td><td align="center"><img src="docs/screenshots/admin-dashboard-tamil.png" width="220"><br><sub>Dashboard in Tamil</sub></td></tr>
+<tr><td align="center"><img src="docs/screenshots/admin-settings.png" width="220"><br><sub>Settings</sub></td></tr>
 </table>
 
 ### Coordinator
